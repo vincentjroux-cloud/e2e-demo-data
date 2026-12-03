@@ -1,18 +1,18 @@
 {
  "scenario": "Northwind Foods & Atlas Beverages (ambient F&B, EMEA + export)",
- "current_week": "Week 45 FY26",
- "current_week_start": "2026-11-01",
+ "current_week": "Week 42 FY26",
+ "current_week_start": "2026-10-11",
  "history": [
-  "Week 45 FY23",
-  "Week 44 FY26"
+  "Week 42 FY23",
+  "Week 41 FY26"
  ],
  "plan": [
-  "Week 45 FY26",
-  "Week 18 FY28"
+  "Week 42 FY26",
+  "Week 15 FY28"
  ],
  "pp_horizon": [
-  "Week 45 FY26",
-  "Week 31 FY27"
+  "Week 42 FY26",
+  "Week 28 FY27"
  ],
  "counts": {
   "finished_goods": 60,
@@ -52,7 +52,7 @@
   "05 Pricing and Costing/productstandardcost.csv": 226,
   "05 Pricing and Costing/systemproductpricing.csv": 120,
   "05 Pricing and Costing/systemcommercialpricing.csv": 665,
-  "06 Demand Planning Specific/budget.csv": 67556,
+  "06 Demand Planning Specific/budget.csv": 67553,
   "06 Demand Planning Specific/Constrained_Supply.csv": 4476,
   "06 Demand Planning Specific/marketingplan.csv": 80,
   "06 Demand Planning Specific/opportunitystages.csv": 6,

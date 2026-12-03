@@ -1,7 +1,7 @@
 Code,DisplayName,Value,Stage,Customer,Probability,RequiredDate,Salesperson,Delete
-10000001,New listing: ShopSwift Germany bars,308937,SF040,SSW | DELOC,0.6,2026-12-27,Tomasz,false
-10000002,Private label tender: ValuMax Poland,110952,SF030,VMX | PLLOC,0.35,2027-02-07,Omar,false
-10000003,Gulf expansion: juices,85508,SF050,GFT | AELOC,0.8,2026-12-13,Giulia,false
-10000004,Foodservice sauces contract,112400,SF020,CHF | FRLOC,0.25,2027-03-21,Omar,false
-10000005,US export iced tea,79779,SF030,AIM | USLOC,0.3,2027-03-07,Hannah,false
-10000006,Summer promo bundle Brightmart,84398,SF040,BRT | UKLOC,0.55,2027-01-10,Lucas,false
+10000001,New listing: ShopSwift Germany bars,308937,SF040,SSW | DELOC,0.6,2026-12-06,Tomasz,false
+10000002,Private label tender: ValuMax Poland,110952,SF030,VMX | PLLOC,0.35,2027-01-17,Omar,false
+10000003,Gulf expansion: juices,85508,SF050,GFT | AELOC,0.8,2026-11-22,Giulia,false
+10000004,Foodservice sauces contract,112400,SF020,CHF | FRLOC,0.25,2027-02-28,Omar,false
+10000005,US export iced tea,79779,SF030,AIM | USLOC,0.3,2027-02-14,Hannah,false
+10000006,Summer promo bundle Brightmart,84398,SF040,BRT | UKLOC,0.55,2026-12-20,Lucas,false
