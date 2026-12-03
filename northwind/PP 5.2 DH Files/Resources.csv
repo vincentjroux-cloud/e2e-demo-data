@@ -1,0 +1,11 @@
+Code,DisplayName,Delete?
+BLEND,Blending & Pasteuriser,FALSE
+PETL,Cold-fill PET Line,FALSE
+SHOT,Shot Filling Line,FALSE
+KETL,Sauce Cooking Kettles,FALSE
+JARL,Jar Filling Line,FALSE
+SQZL,Squeeze Bottle Line,FALSE
+FRY,Continuous Fryer,FALSE
+BAR,Bar Extrusion Line,FALSE
+TRAY,Tray Seal & Retort,FALSE
+PETJ,Hot-fill Juice PET Line,FALSE

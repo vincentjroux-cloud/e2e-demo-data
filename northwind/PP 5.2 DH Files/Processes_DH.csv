@@ -1,0 +1,69 @@
+DisplayName,Code,Parent,Delete?
+Make Fruit Juice Blend Base,P:INT01,PF-INT,false
+Make Tea Concentrate,P:INT02,PF-INT,false
+Make Tomato Sauce Base,P:INT03,PF-INT,false
+Make Cooking Sauce Base,P:INT04,PF-INT,false
+Make Fried Potato Slices,P:INT05,PF-INT,false
+Make Protein Bar Mass,P:INT06,PF-INT,false
+Make Ready Meal Base,P:INT07,PF-INT,false
+Make Carbonated Mineral Water,P:INT08,PF-INT,false
+Make Atlas Orange 1L,P:FG0101,PF-F01,false
+Make Atlas Orange No Pulp 1L,P:FG0102,PF-F01,false
+Make Atlas Apple 1L,P:FG0103,PF-F01,false
+Make Atlas Multivitamin 1L,P:FG0104,PF-F01,false
+Make Atlas Pineapple 1L,P:FG0105,PF-F01,false
+Make Atlas Tropical 1L,P:FG0106,PF-F01,false
+Make Atlas Mango Passion 1L,P:FG0107,PF-F01,false
+Make Atlas Ginger 6x60ml,P:FG0201,PF-F02,false
+Make Atlas Turmeric 6x60ml,P:FG0202,PF-F02,false
+Make Atlas Vitamin C 6x60ml,P:FG0203,PF-F02,false
+Make Atlas Beetroot 6x60ml,P:FG0204,PF-F02,false
+Make Northwind Peach 500ml,P:FG0301,PF-F03,false
+Make Northwind Lemon 500ml,P:FG0302,PF-F03,false
+Make Northwind Green Tea Mint 500ml,P:FG0303,PF-F03,false
+Make Northwind Raspberry 500ml,P:FG0304,PF-F03,false
+Make Northwind Zero Peach 500ml,P:FG0305,PF-F03,false
+Make Northwind Zero Lemon 500ml,P:FG0306,PF-F03,false
+Make Northwind Natural 1.5L,P:FG0401,PF-F04,false
+Make Northwind Lemon 1.5L,P:FG0402,PF-F04,false
+Make Northwind Lime 1.5L,P:FG0403,PF-F04,false
+Make Northwind Cucumber Mint 1.5L,P:FG0404,PF-F04,false
+Make Northwind Berry 1.5L,P:FG0405,PF-F04,false
+Make Northwind Tomato Basil 500g,P:FG0501,PF-F05,false
+Make Northwind Arrabbiata 500g,P:FG0502,PF-F05,false
+Make Northwind Bolognese 500g,P:FG0503,PF-F05,false
+Make Northwind Garlic & Herb 500g,P:FG0504,PF-F05,false
+Make Northwind Puttanesca 500g,P:FG0505,PF-F05,false
+Make Northwind Four Cheese 500g,P:FG0506,PF-F05,false
+Make Northwind Roasted Pepper 500g,P:FG0507,PF-F05,false
+Make Northwind Light Tomato 500g,P:FG0508,PF-F05,false
+Make Atlas Tikka Masala 400g,P:FG0601,PF-F06,false
+Make Atlas Korma 400g,P:FG0602,PF-F06,false
+Make Atlas Sweet & Sour 400g,P:FG0603,PF-F06,false
+Make Atlas Peppercorn 400g,P:FG0604,PF-F06,false
+Make Atlas Mushroom Cream 400g,P:FG0605,PF-F06,false
+Make Atlas Chasseur 400g,P:FG0606,PF-F06,false
+Make Northwind Ketchup 250ml,P:FG0701,PF-F07,false
+Make Northwind Ketchup Reduced Sugar 250ml,P:FG0702,PF-F07,false
+Make Northwind BBQ Sauce 250ml,P:FG0703,PF-F07,false
+Make Northwind Mayonnaise 250ml,P:FG0704,PF-F07,false
+Make Northwind Burger Sauce 250ml,P:FG0705,PF-F07,false
+Make Northwind Sriracha Mayo 250ml,P:FG0706,PF-F07,false
+Make Northwind Sea Salt 150g,P:FG0801,PF-F08,false
+Make Northwind Salt & Vinegar 150g,P:FG0802,PF-F08,false
+Make Northwind Cheese & Onion 150g,P:FG0803,PF-F08,false
+Make Northwind Paprika 150g,P:FG0804,PF-F08,false
+Make Northwind Sour Cream 150g,P:FG0805,PF-F08,false
+Make Northwind Sweet Chilli 150g,P:FG0806,PF-F08,false
+Make Northwind Lentil Chips 150g,P:FG0807,PF-F08,false
+Make Atlas Chocolate 12x40g,P:FG0901,PF-F09,false
+Make Atlas Peanut 12x40g,P:FG0902,PF-F09,false
+Make Atlas Salted Caramel 12x40g,P:FG0903,PF-F09,false
+Make Atlas Berry 12x40g,P:FG0904,PF-F09,false
+Make Atlas Cookie 12x40g,P:FG0905,PF-F09,false
+Make Value Line Chicken Curry 300g,P:FG1001,PF-F10,false
+Make Value Line Chilli con Carne 300g,P:FG1002,PF-F10,false
+Make Value Line Vegetable Risotto 300g,P:FG1003,PF-F10,false
+Make Value Line Lasagne 300g,P:FG1004,PF-F10,false
+Make Value Line Chickpea Tagine 300g,P:FG1005,PF-F10,false
+Make Value Line Beef Stew 300g,P:FG1006,PF-F10,false

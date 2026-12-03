@@ -1,0 +1,114 @@
+Level1,Level1Code,Level2,Level2Code,Level3,Level3Code,Level4,Level4Code,Level5,Level5Code,Level6,Level6Code,Level7,Level7Code,ProcessLevel,ProcessLevelCode,TransactionLevel,TransactionLevelCode,Delete?
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Orange 1L,FG0101,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Orange No Pulp 1L,FG0102,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Apple 1L,FG0103,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Multivitamin 1L,FG0104,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Pineapple 1L,FG0105,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Tropical 1L,FG0106,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Premium Juices 1L,F01,,,,,,,,,Atlas Mango Passion 1L,FG0107,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Juice Shots 6x60ml,F02,,,,,,,,,Atlas Ginger 6x60ml,FG0201,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Juice Shots 6x60ml,F02,,,,,,,,,Atlas Turmeric 6x60ml,FG0202,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Juice Shots 6x60ml,F02,,,,,,,,,Atlas Vitamin C 6x60ml,FG0203,,,FALSE
+Beverages,CAT-B,Atlas Beverages,CAT-B-ATL,Juice Shots 6x60ml,F02,,,,,,,,,Atlas Beetroot 6x60ml,FG0204,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Iced Tea 500ml,F03,,,,,,,,,Northwind Peach 500ml,FG0301,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Iced Tea 500ml,F03,,,,,,,,,Northwind Lemon 500ml,FG0302,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Iced Tea 500ml,F03,,,,,,,,,Northwind Green Tea Mint 500ml,FG0303,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Iced Tea 500ml,F03,,,,,,,,,Northwind Raspberry 500ml,FG0304,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Iced Tea 500ml,F03,,,,,,,,,Northwind Zero Peach 500ml,FG0305,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Iced Tea 500ml,F03,,,,,,,,,Northwind Zero Lemon 500ml,FG0306,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Sparkling Water 1.5L,F04,,,,,,,,,Northwind Natural 1.5L,FG0401,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Sparkling Water 1.5L,F04,,,,,,,,,Northwind Lemon 1.5L,FG0402,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Sparkling Water 1.5L,F04,,,,,,,,,Northwind Lime 1.5L,FG0403,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Sparkling Water 1.5L,F04,,,,,,,,,Northwind Cucumber Mint 1.5L,FG0404,,,FALSE
+Beverages,CAT-B,Northwind Beverages,CAT-B-NOR,Sparkling Water 1.5L,F04,,,,,,,,,Northwind Berry 1.5L,FG0405,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Tomato Basil 500g,FG0501,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Arrabbiata 500g,FG0502,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Bolognese 500g,FG0503,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Garlic & Herb 500g,FG0504,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Puttanesca 500g,FG0505,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Four Cheese 500g,FG0506,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Roasted Pepper 500g,FG0507,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Pasta Sauces 500g,F05,,,,,,,,,Northwind Light Tomato 500g,FG0508,,,FALSE
+Sauces & Condiments,CAT-SC,Atlas Sauces & Condiments,CAT-SC-ATL,Cooking Sauces 400g,F06,,,,,,,,,Atlas Tikka Masala 400g,FG0601,,,FALSE
+Sauces & Condiments,CAT-SC,Atlas Sauces & Condiments,CAT-SC-ATL,Cooking Sauces 400g,F06,,,,,,,,,Atlas Korma 400g,FG0602,,,FALSE
+Sauces & Condiments,CAT-SC,Atlas Sauces & Condiments,CAT-SC-ATL,Cooking Sauces 400g,F06,,,,,,,,,Atlas Sweet & Sour 400g,FG0603,,,FALSE
+Sauces & Condiments,CAT-SC,Atlas Sauces & Condiments,CAT-SC-ATL,Cooking Sauces 400g,F06,,,,,,,,,Atlas Peppercorn 400g,FG0604,,,FALSE
+Sauces & Condiments,CAT-SC,Atlas Sauces & Condiments,CAT-SC-ATL,Cooking Sauces 400g,F06,,,,,,,,,Atlas Mushroom Cream 400g,FG0605,,,FALSE
+Sauces & Condiments,CAT-SC,Atlas Sauces & Condiments,CAT-SC-ATL,Cooking Sauces 400g,F06,,,,,,,,,Atlas Chasseur 400g,FG0606,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Condiments 250ml,F07,,,,,,,,,Northwind Ketchup 250ml,FG0701,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Condiments 250ml,F07,,,,,,,,,Northwind Ketchup Reduced Sugar 250ml,FG0702,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Condiments 250ml,F07,,,,,,,,,Northwind BBQ Sauce 250ml,FG0703,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Condiments 250ml,F07,,,,,,,,,Northwind Mayonnaise 250ml,FG0704,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Condiments 250ml,F07,,,,,,,,,Northwind Burger Sauce 250ml,FG0705,,,FALSE
+Sauces & Condiments,CAT-SC,Northwind Sauces & Condiments,CAT-SC-NOR,Condiments 250ml,F07,,,,,,,,,Northwind Sriracha Mayo 250ml,FG0706,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Sea Salt 150g,FG0801,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Salt & Vinegar 150g,FG0802,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Cheese & Onion 150g,FG0803,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Paprika 150g,FG0804,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Sour Cream 150g,FG0805,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Sweet Chilli 150g,FG0806,,,FALSE
+Snacks,CAT-S,Northwind Snacks,CAT-S-NOR,Crisps & Chips 150g,F08,,,,,,,,,Northwind Lentil Chips 150g,FG0807,,,FALSE
+Snacks,CAT-S,Atlas Snacks,CAT-S-ATL,Protein Bars 12x40g,F09,,,,,,,,,Atlas Chocolate 12x40g,FG0901,,,FALSE
+Snacks,CAT-S,Atlas Snacks,CAT-S-ATL,Protein Bars 12x40g,F09,,,,,,,,,Atlas Peanut 12x40g,FG0902,,,FALSE
+Snacks,CAT-S,Atlas Snacks,CAT-S-ATL,Protein Bars 12x40g,F09,,,,,,,,,Atlas Salted Caramel 12x40g,FG0903,,,FALSE
+Snacks,CAT-S,Atlas Snacks,CAT-S-ATL,Protein Bars 12x40g,F09,,,,,,,,,Atlas Berry 12x40g,FG0904,,,FALSE
+Snacks,CAT-S,Atlas Snacks,CAT-S-ATL,Protein Bars 12x40g,F09,,,,,,,,,Atlas Cookie 12x40g,FG0905,,,FALSE
+Ready Meals,CAT-RM,Value Line Ready Meals,CAT-RM-VAL,Ready Meals Ambient 300g,F10,,,,,,,,,Value Line Chicken Curry 300g,FG1001,,,FALSE
+Ready Meals,CAT-RM,Value Line Ready Meals,CAT-RM-VAL,Ready Meals Ambient 300g,F10,,,,,,,,,Value Line Chilli con Carne 300g,FG1002,,,FALSE
+Ready Meals,CAT-RM,Value Line Ready Meals,CAT-RM-VAL,Ready Meals Ambient 300g,F10,,,,,,,,,Value Line Vegetable Risotto 300g,FG1003,,,FALSE
+Ready Meals,CAT-RM,Value Line Ready Meals,CAT-RM-VAL,Ready Meals Ambient 300g,F10,,,,,,,,,Value Line Lasagne 300g,FG1004,,,FALSE
+Ready Meals,CAT-RM,Value Line Ready Meals,CAT-RM-VAL,Ready Meals Ambient 300g,F10,,,,,,,,,Value Line Chickpea Tagine 300g,FG1005,,,FALSE
+Ready Meals,CAT-RM,Value Line Ready Meals,CAT-RM-VAL,Ready Meals Ambient 300g,F10,,,,,,,,,Value Line Beef Stew 300g,FG1006,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Fruit Juice Blend Base,INT01,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Tea Concentrate,INT02,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Tomato Sauce Base,INT03,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Cooking Sauce Base,INT04,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Fried Potato Slices,INT05,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Protein Bar Mass,INT06,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Ready Meal Base,INT07,,,FALSE
+Components,CMP,Intermediates,CMP-INT,Intermediates (L3),CMP-INT-L3,,,,,,,,,Carbonated Mineral Water,INT08,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Orange Juice Concentrate,RM01,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Apple Juice Concentrate,RM02,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Tropical Fruit Puree,RM03,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Mango Puree,RM04,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Sugar,RM05,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Mineral Salts,RM06,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Black Tea Extract,RM07,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Citric Acid,RM08,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Tomato Paste,RM09,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Onion Puree,RM10,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Garlic Puree,RM11,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Dried Herbs,RM12,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Cream Powder,RM13,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Sunflower Oil,RM14,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Potatoes,RM15,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Salt,RM16,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Seasoning Mix,RM17,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Whey Protein,RM18,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Rolled Oats,RM19,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Cocoa Coating,RM20,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Roasted Peanuts,RM21,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Long Grain Rice,RM22,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Cooked Chicken & Pulses,RM23,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Curry Spice Blend,RM24,,,FALSE
+Components,CMP,Raw Materials,CMP-RM,Raw Materials (L3),CMP-RM-L3,,,,,,,,,Food-grade CO2,RM25,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,PET Bottle 1L,PK-PET1L,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,PET Bottle 500ml,PK-PET500,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,PET Bottle 1.5L,PK-PET15,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Shot Bottle 60ml (6-pack),PK-SHOT,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Glass Jar 500g,PK-JAR500,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Glass Jar 400g,PK-JAR400,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Squeeze Bottle 250ml,PK-SQZ250,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Metallised Crisp Bag 150g,PK-BAG150,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Bar Flow Wrap (12),PK-WRAP,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Retort Tray 300g,PK-TRAY300,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Closure 38mm,PK-CAP38,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Closure 28mm,PK-CAP28,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Twist-off Lid,PK-LID,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Wrap-around Label,PK-LABEL,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Carton Sleeve,PK-SLEEVE,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Shipper Case 6,PK-CS6,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Shipper Case 12-15,PK-CS12,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Shipper Case 8,PK-CS8,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Shrink Film (per case),PK-SHRINK,,,FALSE
+Components,CMP,Packaging,CMP-PK,Packaging (L3),CMP-PK-L3,,,,,,,,,Pallet Wrap & Label,PK-PALLET,,,FALSE

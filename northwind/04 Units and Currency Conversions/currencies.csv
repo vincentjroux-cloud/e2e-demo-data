@@ -1,0 +1,8 @@
+Code,CurrencyName,IndirectQuote,Delete
+EUR,Euro,true,false
+GBP,Pound Sterling,true,false
+USD,United States Dollar,false,false
+PLN,Polish Zloty,false,false
+AED,UAE Dirham,false,false
+TRY,Turkish Lira,false,false
+ZAR,South African Rand,false,false

@@ -1,0 +1,25 @@
+Level1,Level1Code,Level2,Level2Code,Level3,Level3Code,Level4,Level4Code,Level5,Level5Code,Level6,Level6Code,Level7,Level7Code,ProcessLevel,ProcessLevelCode,TransactionLevel,TransactionLevelCode,Delete?
+EMEA,R-EMEA,Europe,SR-EUROPE,United Kingdom,M-UKLOC,,,,,,,,,Brightmart United Kingdom,BRT | UKLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Benelux,M-NLLOC,,,,,,,,,Brightmart Benelux,BRT | NLLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,France,M-FRLOC,,,,,,,,,Maison Marche France,MMC | FRLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Spain,M-ESLOC,,,,,,,,,Maison Marche Spain,MMC | ESLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Germany,M-DELOC,,,,,,,,,Frischland Germany,FRL | DELOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Poland,M-PLLOC,,,,,,,,,Polmarket Poland,PMK | PLLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Italy,M-ITLOC,,,,,,,,,Mercato Italia Italy,MIT | ITLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Spain,M-ESLOC,,,,,,,,,Mercato Italia Spain,MIT | ESLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,United Kingdom,M-UKLOC,,,,,,,,,ValuMax United Kingdom,VMX | UKLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,France,M-FRLOC,,,,,,,,,ValuMax France,VMX | FRLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Germany,M-DELOC,,,,,,,,,ValuMax Germany,VMX | DELOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Poland,M-PLLOC,,,,,,,,,ValuMax Poland,VMX | PLLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Benelux,M-NLLOC,,,,,,,,,ValuMax Benelux,VMX | NLLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,United Kingdom,M-UKLOC,,,,,,,,,CashCarry Pro United Kingdom,CCP | UKLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,France,M-FRLOC,,,,,,,,,CashCarry Pro France,CCP | FRLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,United Kingdom,M-UKLOC,,,,,,,,,ShopSwift United Kingdom,SSW | UKLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Germany,M-DELOC,,,,,,,,,ShopSwift Germany,SSW | DELOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,France,M-FRLOC,,,,,,,,,ShopSwift France,SSW | FRLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,Poland,M-PLLOC,,,,,,,,,ShopSwift Poland,SSW | PLLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,United Kingdom,M-UKLOC,,,,,,,,,ChefLine Foodservice United Kingdom,CHF | UKLOC,,,false
+EMEA,R-EMEA,Europe,SR-EUROPE,France,M-FRLOC,,,,,,,,,ChefLine Foodservice France,CHF | FRLOC,,,false
+EMEA,R-EMEA,Middle East,SR-MIDDLE,UAE & GCC,M-AELOC,,,,,,,,,Gulf Foods Trading UAE & GCC,GFT | AELOC,,,false
+EMEA,R-EMEA,Africa,SR-AFRICA,South Africa,M-ZALOC,,,,,,,,,Cape Provisions South Africa,CPV | ZALOC,,,false
+AMS,R-AMS,North America,SR-NORTHA,United States,M-USLOC,,,,,,,,,Atlantic Imports United States,AIM | USLOC,,,false

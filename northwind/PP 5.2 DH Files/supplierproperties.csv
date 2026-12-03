@@ -1,0 +1,16 @@
+Code,ISComponent,ABC,DefaultCurrency,CountryCode,CountryName,StateCode,StateName,City,SupplierCategorization,PaymentTerms,GroupName,Address1,Address2,TaxIndicator,VATIndicator,ImageFile,ImageURL,Delete?
+SUP01,true,A,EUR,ES,Spain,,,Castellon de la Plana,Regional,60 days,,,,,,,,false
+SUP02,true,B,PLN,PL,Poland,,,Warsaw,Regional,60 days,,,,,,,,false
+SUP03,true,A,EUR,IT,Italy,,,Parma,Regional,60 days,,,,,,,,false
+SUP04,true,A,EUR,FR,France,,,Amiens,Regional,60 days,,,,,,,,false
+SUP05,true,B,USD,AE,United Arab Emirates,,,Dubai,Regional,60 days,,,,,,,,false
+SUP06,true,A,GBP,GB,United Kingdom,,,Spalding,Regional,60 days,,,,,,,,false
+SUP07,true,C,PLN,PL,Poland,,,Gdansk,Regional,60 days,,,,,,,,false
+SUP08,true,B,EUR,IE,Ireland,,,Cork,Regional,60 days,,,,,,,,false
+SUP09,true,B,EUR,NL,Netherlands,,,Amsterdam,Regional,60 days,,,,,,,,false
+SUP10,true,A,USD,CN,China,,,Shenzhen,Offshore,60 days,,,,,,,,false
+SUP11,true,A,EUR,DE,Germany,,,Cologne,Regional,60 days,,,,,,,,false
+SUP12,true,A,EUR,PT,Portugal,,,Leiria,Regional,60 days,,,,,,,,false
+SUP13,true,C,EUR,NL,Netherlands,,,Utrecht,Regional,60 days,,,,,,,,false
+SUP14,true,B,EUR,BE,Belgium,,,Gent,Regional,60 days,,,,,,,,false
+SUP15,true,B,PLN,PL,Poland,,,Poznan,Regional,60 days,,,,,,,,false

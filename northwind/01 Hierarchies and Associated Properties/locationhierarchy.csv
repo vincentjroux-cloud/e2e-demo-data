@@ -1,0 +1,38 @@
+Item,Code,Level1,Level1Code,Level2,Level2Code,Level3,Level3Code,Level4,Level4Code,Level5,Level5Code,Level6,Level6Code,Level7,Level7Code,Delete?
+Leeds Plant,UKPL,EMEA,EMEA,Europe,EUROPE,United Kingdom,C-GB,,,,,,,,,false
+Lyon Plant,FRPL,EMEA,EMEA,Europe,EUROPE,France,C-FR,,,,,,,,,false
+Poznan Plant,PLPL,EMEA,EMEA,Europe,EUROPE,Poland,C-PL,,,,,,,,,false
+Bursa Co-manufacturer,TRCM,EMEA,EMEA,Europe,EUROPE,Turkey,C-TR,,,,,,,,,false
+Rotterdam Hub,NLHUB,EMEA,EMEA,Europe,EUROPE,Netherlands,C-NL,,,,,,,,,false
+Northampton Hub,UKHUB,EMEA,EMEA,Europe,EUROPE,United Kingdom,C-GB,,,,,,,,,false
+Manchester DC,UKDC,EMEA,EMEA,Europe,EUROPE,United Kingdom,C-GB,,,,,,,,,false
+Orleans DC,FRDC,EMEA,EMEA,Europe,EUROPE,France,C-FR,,,,,,,,,false
+Hamburg DC,DEDC,EMEA,EMEA,Europe,EUROPE,Germany,C-DE,,,,,,,,,false
+Warsaw DC,PLDC,EMEA,EMEA,Europe,EUROPE,Poland,C-PL,,,,,,,,,false
+Milan DC,ITDC,EMEA,EMEA,Europe,EUROPE,Italy,C-IT,,,,,,,,,false
+Dubai DC,AEDC,EMEA,EMEA,Middle East,MIDDLE,United Arab Emirates,C-AE,,,,,,,,,false
+United Kingdom,UKLOC,EMEA,EMEA,Europe,EUROPE,United Kingdom,C-GB,,,,,,,,,false
+France,FRLOC,EMEA,EMEA,Europe,EUROPE,France,C-FR,,,,,,,,,false
+Germany,DELOC,EMEA,EMEA,Europe,EUROPE,Germany,C-DE,,,,,,,,,false
+Benelux,NLLOC,EMEA,EMEA,Europe,EUROPE,Netherlands,C-NL,,,,,,,,,false
+Poland,PLLOC,EMEA,EMEA,Europe,EUROPE,Poland,C-PL,,,,,,,,,false
+Italy,ITLOC,EMEA,EMEA,Europe,EUROPE,Italy,C-IT,,,,,,,,,false
+Spain,ESLOC,EMEA,EMEA,Europe,EUROPE,Spain,C-ES,,,,,,,,,false
+UAE & GCC,AELOC,EMEA,EMEA,Middle East,MIDDLE,United Arab Emirates,C-AE,,,,,,,,,false
+South Africa,ZALOC,EMEA,EMEA,Africa,AFRICA,South Africa,C-ZA,,,,,,,,,false
+United States,USLOC,AMS,AMS,North America,NORTHA,United States,C-US,,,,,,,,,false
+Iberia Citrus Cooperative,SUP01,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Mazovia Orchards,SUP02,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Emilia Tomato Growers,SUP03,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Picardie Ingredients,SUP04,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Spice Route Trading,SUP05,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Fenland Farms,SUP06,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Baltic Grain Mills,SUP07,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Munster Dairy Proteins,SUP08,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Gold Coast Cocoa & Nuts,SUP09,External Suppliers,EXTSUPP,Ingredient Suppliers,SUPING,Ingredient Suppliers (L3),SUPING_L3,,,,,,,,,false
+Pearl River Packaging,SUP10,External Suppliers,EXTSUPP,Packaging Suppliers,SUPPK,Packaging Suppliers (L3),SUPPK_L3,,,,,,,,,false
+Rhein PET Preforms,SUP11,External Suppliers,EXTSUPP,Packaging Suppliers,SUPPK,Packaging Suppliers (L3),SUPPK_L3,,,,,,,,,false
+Atlantic Glassworks,SUP12,External Suppliers,EXTSUPP,Packaging Suppliers,SUPPK,Packaging Suppliers (L3),SUPPK_L3,,,,,,,,,false
+Holland Label & Print,SUP13,External Suppliers,EXTSUPP,Packaging Suppliers,SUPPK,Packaging Suppliers (L3),SUPPK_L3,,,,,,,,,false
+Flanders Flexible Films,SUP14,External Suppliers,EXTSUPP,Packaging Suppliers,SUPPK,Packaging Suppliers (L3),SUPPK_L3,,,,,,,,,false
+Wielkopolska Cartons,SUP15,External Suppliers,EXTSUPP,Packaging Suppliers,SUPPK,Packaging Suppliers (L3),SUPPK_L3,,,,,,,,,false

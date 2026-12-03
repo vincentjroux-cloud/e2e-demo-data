@@ -1,0 +1,6 @@
+Code,DisplayName,Delete?
+1,Air,false
+2,Road,false
+3,Sea,false
+4,Rail,false
+5,Intermodal,false

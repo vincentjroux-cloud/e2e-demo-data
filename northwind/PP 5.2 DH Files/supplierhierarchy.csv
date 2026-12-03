@@ -1,0 +1,16 @@
+Level1,Level1Code,Level2,Level2Code,Level3,Level3Code,Level4,Level4Code,Level5,Level5Code,Level6,Level6Code,Level7,Level7Code,ProcessLevel,ProcessLevelCode,Delete?
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,Spain,SUP-ES,,,,,,,,,Iberia Citrus Cooperative,SUP01,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,Poland,SUP-PL,,,,,,,,,Mazovia Orchards,SUP02,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,Italy,SUP-IT,,,,,,,,,Emilia Tomato Growers,SUP03,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,France,SUP-FR,,,,,,,,,Picardie Ingredients,SUP04,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,United Arab Emirates,SUP-AE,,,,,,,,,Spice Route Trading,SUP05,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,United Kingdom,SUP-GB,,,,,,,,,Fenland Farms,SUP06,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,Poland,SUP-PL,,,,,,,,,Baltic Grain Mills,SUP07,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,Ireland,SUP-IE,,,,,,,,,Munster Dairy Proteins,SUP08,false
+All Suppliers,ALLSUP,Ingredient Suppliers,INGSUP,Netherlands,SUP-NL,,,,,,,,,Gold Coast Cocoa & Nuts,SUP09,false
+All Suppliers,ALLSUP,Packaging Suppliers,PACSUP,China,SUP-CN,,,,,,,,,Pearl River Packaging,SUP10,false
+All Suppliers,ALLSUP,Packaging Suppliers,PACSUP,Germany,SUP-DE,,,,,,,,,Rhein PET Preforms,SUP11,false
+All Suppliers,ALLSUP,Packaging Suppliers,PACSUP,Portugal,SUP-PT,,,,,,,,,Atlantic Glassworks,SUP12,false
+All Suppliers,ALLSUP,Packaging Suppliers,PACSUP,Netherlands,SUP-NL,,,,,,,,,Holland Label & Print,SUP13,false
+All Suppliers,ALLSUP,Packaging Suppliers,PACSUP,Belgium,SUP-BE,,,,,,,,,Flanders Flexible Films,SUP14,false
+All Suppliers,ALLSUP,Packaging Suppliers,PACSUP,Poland,SUP-PL,,,,,,,,,Wielkopolska Cartons,SUP15,false

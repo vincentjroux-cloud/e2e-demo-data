@@ -1,0 +1,7 @@
+Code,DisplayName,Delete?
+SF010,Prospect,false
+SF020,Budget Approved,false
+SF030,Quoted,false
+SF040,In Negotiation,false
+SF050,Verbal Win,false
+SF060,Closed Won,false

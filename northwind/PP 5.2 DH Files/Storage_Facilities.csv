@@ -1,0 +1,4 @@
+Code,Description,Delete?
+AMB,Ambient Warehouse (pallets),false
+TANK,Juice & Liquid Base Tanks (L),false
+SILO,Sugar Silo (kg),false

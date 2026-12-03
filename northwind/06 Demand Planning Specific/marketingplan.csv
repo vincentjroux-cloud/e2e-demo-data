@@ -1,0 +1,81 @@
+Time,Product,Customer,Market Size (R),Forecast Market Share (%),Forecast Average Selling Price (R/U),Delete?
+FY26,Premium Juices 1L,Africa,140973165,0.07,3.25,false
+FY26,Premium Juices 1L,Europe,80284295,0.106,3.25,false
+FY26,Premium Juices 1L,Middle East,40975366,0.042,3.25,false
+FY26,Premium Juices 1L,North America,84664996,0.117,3.25,false
+FY26,Juice Shots 6x60ml,Africa,44617997,0.066,6.12,false
+FY26,Juice Shots 6x60ml,Europe,223903254,0.051,6.12,false
+FY26,Juice Shots 6x60ml,Middle East,63608277,0.111,6.12,false
+FY26,Juice Shots 6x60ml,North America,87749126,0.058,6.12,false
+FY26,Iced Tea 500ml,Africa,71267116,0.023,1.5,false
+FY26,Iced Tea 500ml,Europe,221832232,0.078,1.5,false
+FY26,Iced Tea 500ml,Middle East,102881274,0.027,1.5,false
+FY26,Iced Tea 500ml,North America,119692929,0.076,1.5,false
+FY26,Sparkling Water 1.5L,Africa,120672843,0.099,0.94,false
+FY26,Sparkling Water 1.5L,Europe,269348074,0.058,0.94,false
+FY26,Sparkling Water 1.5L,Middle East,125894940,0.103,0.94,false
+FY26,Sparkling Water 1.5L,North America,124397721,0.074,0.94,false
+FY26,Pasta Sauces 500g,Africa,56644126,0.101,2.88,false
+FY26,Pasta Sauces 500g,Europe,322208770,0.101,2.88,false
+FY26,Pasta Sauces 500g,Middle East,67094638,0.051,2.88,false
+FY26,Pasta Sauces 500g,North America,111013380,0.095,2.88,false
+FY26,Cooking Sauces 400g,Africa,144673924,0.029,2.62,false
+FY26,Cooking Sauces 400g,Europe,336007749,0.093,2.62,false
+FY26,Cooking Sauces 400g,Middle East,52945129,0.028,2.62,false
+FY26,Cooking Sauces 400g,North America,97372447,0.12,2.62,false
+FY26,Condiments 250ml,Africa,115727903,0.074,2,false
+FY26,Condiments 250ml,Europe,330600395,0.102,2,false
+FY26,Condiments 250ml,Middle East,40816375,0.031,2,false
+FY26,Condiments 250ml,North America,35575972,0.096,2,false
+FY26,Crisps & Chips 150g,Africa,102422136,0.041,2.38,false
+FY26,Crisps & Chips 150g,Europe,97506903,0.083,2.38,false
+FY26,Crisps & Chips 150g,Middle East,140613376,0.095,2.38,false
+FY26,Crisps & Chips 150g,North America,67964549,0.049,2.38,false
+FY26,Protein Bars 12x40g,Africa,95213019,0.066,18.12,false
+FY26,Protein Bars 12x40g,Europe,545635251,0.095,18.12,false
+FY26,Protein Bars 12x40g,Middle East,117021392,0.088,18.12,false
+FY26,Protein Bars 12x40g,North America,41539979,0.117,18.12,false
+FY26,Ready Meals Ambient 300g,Africa,61139044,0.091,3.62,false
+FY26,Ready Meals Ambient 300g,Europe,303330314,0.1,3.62,false
+FY26,Ready Meals Ambient 300g,Middle East,128179656,0.119,3.62,false
+FY26,Ready Meals Ambient 300g,North America,68401038,0.059,3.62,false
+FY27,Premium Juices 1L,Africa,135857474,0.095,3.25,false
+FY27,Premium Juices 1L,Europe,550953353,0.066,3.25,false
+FY27,Premium Juices 1L,Middle East,129003973,0.029,3.25,false
+FY27,Premium Juices 1L,North America,114459606,0.039,3.25,false
+FY27,Juice Shots 6x60ml,Africa,83376151,0.082,6.12,false
+FY27,Juice Shots 6x60ml,Europe,183850761,0.082,6.12,false
+FY27,Juice Shots 6x60ml,Middle East,80548679,0.097,6.12,false
+FY27,Juice Shots 6x60ml,North America,127502956,0.079,6.12,false
+FY27,Iced Tea 500ml,Africa,33127119,0.111,1.5,false
+FY27,Iced Tea 500ml,Europe,103920419,0.064,1.5,false
+FY27,Iced Tea 500ml,Middle East,138550700,0.068,1.5,false
+FY27,Iced Tea 500ml,North America,30953343,0.06,1.5,false
+FY27,Sparkling Water 1.5L,Africa,101223943,0.1,0.94,false
+FY27,Sparkling Water 1.5L,Europe,154584083,0.053,0.94,false
+FY27,Sparkling Water 1.5L,Middle East,105624571,0.025,0.94,false
+FY27,Sparkling Water 1.5L,North America,125116331,0.027,0.94,false
+FY27,Pasta Sauces 500g,Africa,81679509,0.073,2.88,false
+FY27,Pasta Sauces 500g,Europe,487295509,0.035,2.88,false
+FY27,Pasta Sauces 500g,Middle East,97942198,0.071,2.88,false
+FY27,Pasta Sauces 500g,North America,86824621,0.071,2.88,false
+FY27,Cooking Sauces 400g,Africa,35662781,0.104,2.62,false
+FY27,Cooking Sauces 400g,Europe,119981411,0.043,2.62,false
+FY27,Cooking Sauces 400g,Middle East,134422445,0.061,2.62,false
+FY27,Cooking Sauces 400g,North America,131051013,0.073,2.62,false
+FY27,Condiments 250ml,Africa,73501387,0.064,2,false
+FY27,Condiments 250ml,Europe,103921430,0.059,2,false
+FY27,Condiments 250ml,Middle East,104732826,0.028,2,false
+FY27,Condiments 250ml,North America,140006177,0.056,2,false
+FY27,Crisps & Chips 150g,Africa,81933490,0.045,2.38,false
+FY27,Crisps & Chips 150g,Europe,577265504,0.11,2.38,false
+FY27,Crisps & Chips 150g,Middle East,103745950,0.105,2.38,false
+FY27,Crisps & Chips 150g,North America,53568005,0.084,2.38,false
+FY27,Protein Bars 12x40g,Africa,91482061,0.084,18.12,false
+FY27,Protein Bars 12x40g,Europe,310825651,0.051,18.12,false
+FY27,Protein Bars 12x40g,Middle East,116114472,0.043,18.12,false
+FY27,Protein Bars 12x40g,North America,44825116,0.085,18.12,false
+FY27,Ready Meals Ambient 300g,Africa,36649594,0.053,3.62,false
+FY27,Ready Meals Ambient 300g,Europe,245431979,0.034,3.62,false
+FY27,Ready Meals Ambient 300g,Middle East,95256556,0.064,3.62,false
+FY27,Ready Meals Ambient 300g,North America,138162481,0.103,3.62,false

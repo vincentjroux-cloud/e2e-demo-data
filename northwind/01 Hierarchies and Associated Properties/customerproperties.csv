@@ -1,0 +1,25 @@
+Code,Imported ISForecast,Imported ISPlanned,Imported ISSystemForecast,DefaultCurrency,CountryCode,CountryName,StateCode,StateName,CustomerChannel,CustomerLocation,CustomerEntity,ABC,XYZ,CustomerIntroductionDate,FirstShipDate,CustomerDiscontinuedDate,GroupName,Address1,Address2,City,CustomerType,DistributionChannel,SalesTeam,SalesRep,Industry,TaxIndicator,VATIndicator,ImageFile,Delete?
+MIT | ITLOC,TRUE,TRUE,TRUE,EUR,adm0_IT,Italy,,,GRO,ITLOC,MIT,A,,,,,Mercato Italia,,,Rome,,,,,,,,,false
+SSW | DELOC,TRUE,TRUE,TRUE,EUR,adm0_DE,Germany,,,INT,DELOC,SSW,A,,,,,ShopSwift,,,Frankfurt,,,,,,,,,false
+FRL | DELOC,TRUE,TRUE,TRUE,EUR,adm0_DE,Germany,,,GRO,DELOC,FRL,A,,,,,Frischland,,,Frankfurt,,,,,,,,,false
+BRT | UKLOC,TRUE,TRUE,TRUE,GBP,adm0_GB,United Kingdom,,,GRO,UKLOC,BRT,A,,,,,Brightmart,,,Birmingham,,,,,,,,,false
+GFT | AELOC,TRUE,TRUE,TRUE,AED,adm0_AE,United Arab Emirates,,,RET,AELOC,GFT,A,,,,,Gulf Foods Trading,,,Abu Dhabi,,,,,,,,,false
+MMC | FRLOC,TRUE,TRUE,TRUE,EUR,adm0_FR,France,,,GRO,FRLOC,MMC,A,,,,,Maison Marche,,,Paris,,,,,,,,,false
+BRT | NLLOC,TRUE,TRUE,TRUE,EUR,adm0_NL,Netherlands,,,GRO,NLLOC,BRT,B,,,,,Brightmart,,,Utrecht,,,,,,,,,false
+CCP | FRLOC,TRUE,TRUE,TRUE,EUR,adm0_FR,France,,,RET,FRLOC,CCP,B,,,,,CashCarry Pro,,,Paris,,,,,,,,,false
+MIT | ESLOC,TRUE,TRUE,TRUE,EUR,adm0_ES,Spain,,,GRO,ESLOC,MIT,B,,,,,Mercato Italia,,,Alcobendas,,,,,,,,,false
+VMX | DELOC,TRUE,TRUE,TRUE,EUR,adm0_DE,Germany,,,RET,DELOC,VMX,B,,,,,ValuMax,,,Frankfurt,,,,,,,,,false
+MMC | ESLOC,TRUE,TRUE,TRUE,EUR,adm0_ES,Spain,,,GRO,ESLOC,MMC,B,,,,,Maison Marche,,,Alcobendas,,,,,,,,,false
+SSW | UKLOC,TRUE,TRUE,TRUE,GBP,adm0_GB,United Kingdom,,,INT,UKLOC,SSW,B,,,,,ShopSwift,,,Birmingham,,,,,,,,,false
+CCP | UKLOC,TRUE,TRUE,TRUE,GBP,adm0_GB,United Kingdom,,,RET,UKLOC,CCP,B,,,,,CashCarry Pro,,,Birmingham,,,,,,,,,false
+SSW | PLLOC,TRUE,TRUE,TRUE,PLN,adm0_PL,Poland,,,INT,PLLOC,SSW,B,,,,,ShopSwift,,,Lodz,,,,,,,,,false
+VMX | NLLOC,TRUE,TRUE,TRUE,EUR,adm0_NL,Netherlands,,,RET,NLLOC,VMX,B,,,,,ValuMax,,,Utrecht,,,,,,,,,false
+PMK | PLLOC,TRUE,TRUE,TRUE,PLN,adm0_PL,Poland,,,GRO,PLLOC,PMK,C,,,,,Polmarket,,,Lodz,,,,,,,,,false
+VMX | PLLOC,TRUE,TRUE,TRUE,PLN,adm0_PL,Poland,,,RET,PLLOC,VMX,C,,,,,ValuMax,,,Lodz,,,,,,,,,false
+CPV | ZALOC,TRUE,TRUE,TRUE,ZAR,adm0_ZA,South Africa,,,RET,ZALOC,CPV,C,,,,,Cape Provisions,,,Johannesburg,,,,,,,,,false
+SSW | FRLOC,TRUE,TRUE,TRUE,EUR,adm0_FR,France,,,INT,FRLOC,SSW,C,,,,,ShopSwift,,,Paris,,,,,,,,,false
+CHF | FRLOC,TRUE,TRUE,TRUE,EUR,adm0_FR,France,,,RET,FRLOC,CHF,C,,,,,ChefLine Foodservice,,,Paris,,,,,,,,,false
+AIM | USLOC,TRUE,TRUE,TRUE,USD,adm0_US,United States,,,RET,USLOC,AIM,C,,,,,Atlantic Imports,,,Newark,,,,,,,,,false
+CHF | UKLOC,TRUE,TRUE,TRUE,GBP,adm0_GB,United Kingdom,,,RET,UKLOC,CHF,C,,,,,ChefLine Foodservice,,,Birmingham,,,,,,,,,false
+VMX | UKLOC,TRUE,TRUE,TRUE,GBP,adm0_GB,United Kingdom,,,RET,UKLOC,VMX,C,,,,,ValuMax,,,Birmingham,,,,,,,,,false
+VMX | FRLOC,TRUE,TRUE,TRUE,EUR,adm0_FR,France,,,RET,FRLOC,VMX,C,,,,,ValuMax,,,Paris,,,,,,,,,false

@@ -1,0 +1,16 @@
+Resource,Plant,Resources at locations,ResourceProfile,Delete?,UseResourcesGlobalValues,Force resource to be fully utilised?
+FRY,UKPL,FRY | UKPL,,false,true,false
+KETL,UKPL,KETL | UKPL,,false,true,false
+JARL,UKPL,JARL | UKPL,,false,true,false
+SQZL,UKPL,SQZL | UKPL,,false,true,false
+BLEND,FRPL,BLEND | FRPL,,false,true,false
+PETJ,FRPL,PETJ | FRPL,,false,true,false
+SHOT,FRPL,SHOT | FRPL,,false,true,false
+KETL,FRPL,KETL | FRPL,,false,true,false
+JARL,FRPL,JARL | FRPL,,false,true,false
+PETL,PLPL,PETL | PLPL,,false,true,false
+BAR,PLPL,BAR | PLPL,,false,true,false
+TRAY,PLPL,TRAY | PLPL,,false,true,false
+BLEND,TRCM,BLEND | TRCM,,false,true,false
+PETJ,TRCM,PETJ | TRCM,,false,true,false
+TRAY,TRCM,TRAY | TRCM,,false,true,false

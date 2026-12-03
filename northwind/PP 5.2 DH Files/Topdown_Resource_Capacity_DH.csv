@@ -1,0 +1,21 @@
+Shift,Resource,Days run per period,Shifts per Day,Capacity per Shift,Operating Cost (per unit of capacity),Delete?
+Regular,BLEND,5,2,8,120,FALSE
+Overtime,BLEND,1,2,8,260,FALSE
+Regular,PETL,5,2,8,180,FALSE
+Overtime,PETL,1,2,8,390,FALSE
+Regular,SHOT,5,1,8,140,FALSE
+Overtime,SHOT,1,1,8,300,FALSE
+Regular,KETL,5,2,8,110,FALSE
+Overtime,KETL,1,2,8,240,FALSE
+Regular,JARL,5,2,8,150,FALSE
+Overtime,JARL,1,2,8,320,FALSE
+Regular,SQZL,5,1,8,130,FALSE
+Overtime,SQZL,1,1,8,280,FALSE
+Regular,FRY,5,3,8,160,FALSE
+Overtime,FRY,1,3,8,350,FALSE
+Regular,BAR,5,2,8,140,FALSE
+Overtime,BAR,1,2,8,300,FALSE
+Regular,TRAY,5,2,8,170,FALSE
+Overtime,TRAY,1,2,8,360,FALSE
+Regular,PETJ,5,2,8,190,FALSE
+Overtime,PETJ,1,2,8,410,FALSE

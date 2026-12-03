@@ -1,0 +1,8 @@
+Code,DisplayName,ISKeyUOM,Delete
+UN,Units,true,false
+BO,Boxes,true,false
+CA,Cartons,true,false
+PA,Pallets,false,false
+KG,Kilograms,false,false
+LI,Litres,false,false
+MT,Metric Tonnes,false,false
